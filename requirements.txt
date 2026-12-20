@@ -1,0 +1,4 @@
+numpy
+matplotlib
+cairosvg        # figures/ の図をアウトライン化PDFで出力するために使用
+# qarray        # code/qarray_3qd_reference.py を --reference-only なしで実行する場合のみ
