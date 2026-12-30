@@ -10,8 +10,8 @@
 Python 3.10 以降を想定しています。
 
 ```bash
-git clone <このリポジトリのURL>
-cd <リポジトリ名>
+git clone https://github.com/0divisor-crypto/semiconductor-qc-book-code.git
+cd semiconductor-qc-book-code
 python -m venv .venv && source .venv/bin/activate   # 任意
 pip install -r requirements.txt
 ```
@@ -31,7 +31,24 @@ python code/qarray_3qd_reference.py --reference-only   # NumPy だけで動く�
 python code/qarray_3qd_reference.py                    # QArray も使う（pip install qarray が必要）
 ```
 
-図は `figs/new/` に保存されます。
+計算例のグラフは `figs/new/` に保存されます。
+
+## 演習用Notebook（`code/exercises/`）
+
+第18章の演習 18.1〜18.18 を、問題ごとに実行できるインタラクティブNotebookです。
+
+```bash
+jupyter lab code/exercises/chapter18_interactive.ipynb
+```
+
+`ipympl` を使ってスライダー付きのグラフを表示します。Notebook実行環境（JupyterLabなど）は別途用意してください。グラフの表示環境によっては `widget` の設定に失敗するため、Notebook内のフォールバックにより `inline` 表示に切り替わります。
+
+Google Colaboratoryでも実行できます。リポジトリをColab環境にアップロードまたはマウントし、`code/exercises/chapter18_interactive.ipynb` を開いてください。Colabでは `ipympl` とスライダー表示を有効にするため、必要に応じて次を最初のセルとして実行します。
+
+```python
+!pip install ipympl
+%matplotlib widget
+```
 
 ## 図の生成スクリプト（`figures/`）
 
